@@ -1,0 +1,6 @@
+{
+  "name": "AutoTyper Keyboard",
+  "description": "Android Studio Input Method Editor (IME) project in Kotlin with live Android device simulator and complete downloadable project source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
